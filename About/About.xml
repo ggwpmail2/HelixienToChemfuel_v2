@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Helixien to Chemfuel Refinery</name>
+  <author>ChatGPT</author>
+  <description>Adds a building that converts Helixien Gas into Chemfuel.</description>
+  <packageId>chatgpt.helixien2chemfuel</packageId>
+  <modDependencies>
+    <li>
+      <packageId>void.characterhelium</packageId>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2877699803</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>VanillaExpanded.VCEF</packageId>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+</ModMetaData>

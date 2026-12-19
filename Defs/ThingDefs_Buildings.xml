@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>HelixienRefinery</defName>
+    <label>helixien refinery</label>
+    <description>Converts Helixien Gas into Chemfuel and connects to both gas and chemfuel pipe networks.</description>
+    <graphicData>
+      <texPath>Things/Building/HelixienRefinery</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(2,2)</size>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_PowerTrader">
+        <basePowerConsumption>350</basePowerConsumption>
+      </li>
+      <!-- Input: Helixien Gas Pipe -->
+      <li Class="PipeSystem.CompProperties_PipeNetTank">
+        <pipeNet>Helixien_Gas</pipeNet>
+        <tankSize>100</tankSize>
+      </li>
+      <!-- Output: Chemfuel Pipe -->
+      <li Class="PipeSystem.CompProperties_PipeNetTank">
+        <pipeNet>Chemfuel</pipeNet>
+        <tankSize>50</tankSize>
+        <refuelable>true</refuelable>
+      </li>
+    </comps>
+    <building>
+      <workSpeedFactor>1.0</workSpeedFactor>
+    </building>
+    <thingClass>Building_WorkTable</thingClass>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <recipes>
+      <li>Recipe_HelixienToChemfuel</li>
+    </recipes>
+  </ThingDef>
+</Defs>
